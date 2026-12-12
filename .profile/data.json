@@ -1,5 +1,5 @@
 {
- "key": "a1cec918",
+ "key": "140390ba",
  "stars": 1,
  "contributions": 205,
  "repos": 12,
@@ -130,13 +130,17 @@
    {
     "c": 0,
     "day": 11,
-    "today": true
+    "today": false
    },
-   null
+   {
+    "c": 0,
+    "day": 12,
+    "today": true
+   }
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 0,
   "longest": 3
  },
  "pins": [
