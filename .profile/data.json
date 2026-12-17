@@ -1,9 +1,9 @@
 {
- "key": "bed749de",
- "stars": 1,
+ "key": "295072a1",
+ "stars": 3,
  "contributions": 206,
  "repos": 12,
- "followers": 3,
+ "followers": 4,
  "languages": [
   [
    "C",
@@ -173,7 +173,7 @@
    "url": "https://github.com/batata123muitoboa-dot/NyteOS",
    "text": "An Operating System made from scratch using Assembly and C.",
    "fork": false,
-   "stars": 1,
+   "stars": 3,
    "language": "C",
    "topics": [
     "assembly",
@@ -213,7 +213,7 @@
    "url": "https://github.com/batata123muitoboa-dot/NyteOS",
    "text": "An Operating System made from scratch using Assembly and C.",
    "fork": false,
-   "stars": 1,
+   "stars": 3,
    "language": "C",
    "topics": [
     "assembly",
