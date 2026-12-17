@@ -1,5 +1,5 @@
 {
- "key": "da60a6dd",
+ "key": "bed749de",
  "stars": 1,
  "contributions": 206,
  "repos": 12,
@@ -120,9 +120,13 @@
    {
     "c": 0,
     "day": 16,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 17,
     "today": true
    },
-   null,
    null,
    null
   ]
