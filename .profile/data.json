@@ -1,8 +1,8 @@
 {
- "key": "4463d39b",
+ "key": "fae7fbae",
  "stars": 3,
- "contributions": 205,
- "repos": 12,
+ "contributions": 219,
+ "repos": 14,
  "followers": 4,
  "languages": [
   [
@@ -18,12 +18,20 @@
    195814
   ],
   [
-   "Assembly",
-   8087
+   "C++",
+   73293
   ],
   [
-   "Linker Script",
-   529
+   "JavaScript",
+   34464
+  ],
+  [
+   "CSS",
+   11103
+  ],
+  [
+   "Assembly",
+   8087
   ]
  ],
  "days": [
@@ -108,7 +116,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 14,
     "day": 21,
     "today": true
    },
@@ -120,7 +128,7 @@
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 1,
   "longest": 3
  },
  "pins": [
@@ -214,6 +222,43 @@
     "kernel",
     "os",
     "osdev"
+   ]
+  },
+  {
+   "name": "Chessy-UI",
+   "url": "https://github.com/batata123muitoboa-dot/Chessy-UI",
+   "text": "An interface for Chessy.",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": [
+    "chess",
+    "chess-board",
+    "chessboard",
+    "css",
+    "html",
+    "html-css",
+    "html-css-javascript",
+    "html5",
+    "interface",
+    "javascript"
+   ]
+  },
+  {
+   "name": "Chessy",
+   "url": "https://github.com/batata123muitoboa-dot/Chessy",
+   "text": "A lightweight chess engine written in C++20, with an estimated playing strength of 1800–2200 Elo.",
+   "fork": false,
+   "stars": 0,
+   "language": "C++",
+   "topics": [
+    "chess",
+    "chess-ai",
+    "chess-bot",
+    "chess-engine",
+    "cpp",
+    "cpp-programming",
+    "cpp20"
    ]
   },
   {
