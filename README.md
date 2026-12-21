@@ -10,7 +10,7 @@
 
 <a href="https://github.com/batata123muitoboa-dot/RainDrop"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-raindrop-dark.svg"><img src="assets/project-raindrop-light.svg" width="49%" alt="RainDrop"></picture></a>&nbsp;<a href="https://github.com/batata123muitoboa-dot/RIMG"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-rimg-dark.svg"><img src="assets/project-rimg-light.svg" width="49%" alt="RIMG"></picture></a>
 
-<a href="https://github.com/batata123muitoboa-dot/Solua"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-solua-dark.svg"><img src="assets/project-solua-light.svg" width="49%" alt="Solua"></picture></a>&nbsp;<a href="https://github.com/batata123muitoboa-dot/ms10-rules"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-ms10-rules-dark.svg"><img src="assets/project-ms10-rules-light.svg" width="49%" alt="ms10-rules"></picture></a>
+<a href="https://github.com/batata123muitoboa-dot/Solua"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-solua-dark.svg"><img src="assets/project-solua-light.svg" width="49%" alt="Solua"></picture></a>&nbsp;<a href="https://github.com/batata123muitoboa-dot/Chessy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-chessy-dark.svg"><img src="assets/project-chessy-light.svg" width="49%" alt="Chessy"></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 

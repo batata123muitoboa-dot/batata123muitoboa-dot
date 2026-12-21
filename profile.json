@@ -18,8 +18,8 @@
     "buttons"
   ],
   "hidden": [
-    "buttons",
-    "stack"
+    "stack",
+    "buttons"
   ],
   "hero": {
     "greeting": "Hi, I'm",
@@ -89,7 +89,7 @@
       "RainDrop",
       "RIMG",
       "Solua",
-      "ms10-rules"
+      "Chessy"
     ],
     "overrides": {
       "Rainnsland": {
@@ -118,6 +118,10 @@
       },
       "Solua": {
         "shape": "flower"
+      },
+      "Chessy": {
+        "shape": "soft",
+        "text": "A lightweight chess engine written in C++20, with an estimated playing strength of 1800–2200 Elo."
       }
     },
     "empty": "No description yet.",
