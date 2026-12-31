@@ -1,9 +1,9 @@
 {
- "key": "63f8ada7",
+ "key": "1962f265",
  "stars": 3,
  "contributions": 222,
  "repos": 14,
- "followers": 4,
+ "followers": 5,
  "languages": [
   [
    "C",
@@ -128,9 +128,13 @@
    {
     "c": 0,
     "day": 30,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 31,
     "today": true
    },
-   null,
    null,
    null
   ]
